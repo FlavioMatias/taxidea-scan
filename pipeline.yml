@@ -1,0 +1,7 @@
+modules:
+  xss:
+    enabled: true
+    skip_params:
+      - page
+      - limit
+      - sort

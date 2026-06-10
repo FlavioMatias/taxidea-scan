@@ -1,0 +1,20 @@
+base_url: "http://localhost:8080"
+
+swagger:
+  path: "/v3/api-docs"
+
+auth:
+  login:
+    method: POST
+    endpoint: "/auth/login"
+    token_path: "token"
+    token_type_path: "type"
+  profiles:
+    admin:
+      cpf: "00000000000"
+    readonly:
+      cpf: "11111111111"
+
+params:
+  id: 1
+  userId: 42
